@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#74B9FF"/>
+      <stop offset="100%" style="stop-color:#0984E3"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="url(#bg)"/>
+  <g transform="translate(24, 20)">
+    <!-- Calendar -->
+    <rect x="0" y="4" width="80" height="80" rx="8" fill="rgba(255,255,255,0.2)"/>
+    <rect x="20" y="0" width="8" height="10" rx="2" fill="rgba(255,255,255,0.5)"/>
+    <rect x="52" y="0" width="8" height="10" rx="2" fill="rgba(255,255,255,0.5)"/>
+    <text x="40" y="32" text-anchor="middle" fill="#fff" font-size="10" font-family="Arial">会议纪要</text>
+    <line x1="12" y1="38" x2="68" y2="38" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+    <rect x="12" y="44" width="56" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+    <rect x="12" y="52" width="50" height="3" rx="1.5" fill="rgba(255,255,255,0.4)"/>
+    <rect x="12" y="60" width="53" height="3" rx="1.5" fill="rgba(255,255,255,0.4)"/>
+    <rect x="12" y="72" width="30" height="3" rx="1.5" fill="rgba(255,255,255,0.6)"/>
+    <rect x="12" y="80" width="45" height="3" rx="1.5" fill="rgba(255,255,255,0.4)"/>
+  </g>
+</svg>
